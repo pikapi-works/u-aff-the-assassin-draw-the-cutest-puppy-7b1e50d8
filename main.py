@@ -3,6 +3,31 @@
 # pupils slide after it - a caught moment, not just a portrait.
 # Pure procedural drawing with PIL. Deterministic: no random, no time, no network.
 # Run: python3 main.py  -> writes /output/entry.png (1024x1024)
+"""Draw the Cutest Puppy - entry program.
+
+Draws one original illustration, procedurally, with PIL: a golden
+puppy caught mid-moment as a butterfly hovers over its raised front
+paw. Both pupils slide after the butterfly; that single caught
+instant, rather than a static portrait, is the whole idea.
+
+Scene inventory (back to front):
+  * warm cream gradient sky and a soft sun in the top-left corner,
+  * soft polka dots and a green grass strip along the bottom,
+  * small five-petal flowers scattered on the grass,
+  * the puppy: a light-tipped tail behind the body, a round body
+    with a pale belly patch, big front paws with toe lines,
+  * long floppy ears in a darker gold, a round head with a
+    three-lobe forehead tuft and darker patches around the eyes,
+  * huge glossy eyes with two highlights each, pink blush,
+  * a pale muzzle, dark nose, smiling mouth and a pink tongue,
+  * a red collar with a round gold bone tag,
+  * the butterfly itself, plus two sparkles beside it,
+  * floating hearts and two paw prints in the air.
+
+Determinism: no randomness, no clock, no network, no input files.
+The picture is rendered at 2x and downscaled with LANCZOS, so two
+runs of this program write byte-identical PNG files.
+"""
 import os
 from PIL import Image, ImageDraw
 
